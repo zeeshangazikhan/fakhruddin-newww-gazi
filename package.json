@@ -1,0 +1,59 @@
+{
+  "name": "zeeshangazi-next-js",
+  "version": "0.1.2",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "clean": "rm -rf node_modules package-lock.json yarn.lock",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.1",
+    "@hookform/resolvers": "^5.2.2",
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8",
+    "gsap": "^3.13.0",
+    "imagesloaded": "^5.0.0",
+    "isotope-layout": "^3.0.6",
+    "jquery": "^4.0.0",
+    "next": "^16.1.6",
+    "next-themes": "^0.4.6",
+    "react": "^19.2.4",
+    "react-bootstrap": "^2.10.2",
+    "react-compare-image": "^3.4.0",
+    "react-dom": "^19.2.4",
+    "react-fast-marquee": "^1.6.4",
+    "react-hook-form": "^7.51.5",
+    "react-paginate": "^8.2.0",
+    "react-range": "^1.8.14",
+    "react-scroll": "^1.9.0",
+    "react-slick": "^0.31.0",
+    "react-use": "^17.5.0",
+    "sass": "^1.93.1",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.2",
+    "three": "^0.183.1",
+    "yup": "^1.4.0"
+  },
+  "resolutions": {
+    "three": "^0.179.1",
+    "@types/react": "19.2.3",
+    "@types/react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/imagesloaded": "^4.1.6",
+    "@types/isotope-layout": "^3.0.13",
+    "@types/jquery": "^4.0.0",
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-scroll": "^1.8.10",
+    "@types/react-slick": "^0.23.13",
+    "@types/three": "^0.183.1",
+    "eslint": "^10.0.2",
+    "eslint-config-next": "^16.1.6",
+    "typescript": "^5"
+  }
+}
